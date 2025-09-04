@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 検索にヒットさせない -->
+    <meta name="robots" content="noindex" />
+
+    <title>ワンリーベル株式会社</title>
+    <meta
+      name="description"
+      content="ワンリーベル株式会社はお客様と共に「快適な家・居心地のいい家・イコール住み心地のいい家」づくりを目指しています。新築、リフォームはもちろん、お家に関するお困りごと等ございましたら、お気軽にご相談ください。"
+    />
+    <meta
+      name="keywords"
+      content="ワンリーベル, oneliebell, 工務店, 中古住宅, 注文住宅, リフォーム, リノベーション"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- スリックシート -->
+    <link rel="stylesheet" href="./slick/slick.css" />
+    <link rel="stylesheet" href="./slick/slick-theme.css" />
+
+    <!-- スタイルシート -->
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="header__container">
+          <div class="header__logo">
+            <a class="header__logo-img" href="#"
+              ><img
+                src="./img/logo.png"
+                alt="ONELIEBELL"
+                width="60"
+                height="40"
+            /></a>
+          </div>
+          <button
+            type="button"
+            id="js-button-drawer"
+            class="header__menu-button"
+          >
+            MENU
+          </button>
+
+          <div id="js-drawer" class="header__contents">
+            <nav class="header__nav">
+              <ul class="header__nav-list">
+                <li class="header__nav-item">
+                  <a href="#news" class="header__nav-link button">
+                    <span class="button__text">NEWS -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#future" class="header__nav-link button">
+                    <span class="button__text">ONELIEBELLの目指すもの -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#works" class="header__nav-link button">
+                    <span class="button__text">WORKS -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#about" class="header__nav-link button">
+                    <span class="button__text">会社概要 -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#message" class="header__nav-link button">
+                    <span class="button__text">ご挨拶 -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#cases" class="header__nav-link button">
+                    <span class="button__text">施工事例 -</span>
+                  </a>
+                </li>
+                <li class="header__nav-item">
+                  <a href="#contact" class="header__nav-link button button--bg">
+                    <span class="button__icon">
+                      <svg
+                        width="20"
+                        height="16"
+                        viewBox="0 0 20 16"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M2.5 2.28406C2.15625 2.28406 1.875 2.56339 1.875 2.90479V3.76217L8.61328 9.25563C9.42188 9.91515 10.582 9.91515 11.3906 9.25563L18.125 3.76217V2.90479C18.125 2.56339 17.8438 2.28406 17.5 2.28406H2.5ZM1.875 6.17138V12.8365C1.875 13.1779 2.15625 13.4572 2.5 13.4572H17.5C17.8438 13.4572 18.125 13.1779 18.125 12.8365V6.17138L12.5781 10.6949C11.0781 11.917 8.91797 11.917 7.42188 10.6949L1.875 6.17138ZM0 2.90479C0 1.53531 1.12109 0.421875 2.5 0.421875H17.5C18.8789 0.421875 20 1.53531 20 2.90479V12.8365C20 14.2059 18.8789 15.3194 17.5 15.3194H2.5C1.12109 15.3194 0 14.2059 0 12.8365V2.90479Z"
+                          class="button__icon-path button__icon-path--contact"
+                        />
+                      </svg>
+                    </span>
+                    <span class="button__text">CONTACT -</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="fv">
+          <!-- 1枚目セット -->
+          <div class="slide slide1">
+            <div class="images images01">
+              <img
+                src="./img/fv/leaf.jpg"
+                alt="1枚目の写真1"
+                class="photo1 img01"
+              />
+              <div class="slide1-right">
+                <img
+                  src="./img/fv/door1.jpg"
+                  alt="1枚目の写真2"
+                  class="photo2 img02"
+                />
+                <div class="text slide1-right-text">
+                  ワンリーベルの目指す家づくりは
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2枚目セット -->
+          <div class="slide slide2">
+            <div class="images images2">
+              <div class="slide2-left">
+                <div class="text slide2-left-text">快適な家</div>
+                <img
+                  src="./img/fv/house1.jpg"
+                  alt="2枚目の写真1"
+                  class="photo1 img03"
+                />
+              </div>
+              <img
+                src="./img/fv/house2.JPG"
+                alt="2枚目の写真2"
+                class="photo2 img04"
+              />
+            </div>
+          </div>
+
+          <!-- 3枚目セット -->
+          <div class="slide slide3">
+            <div class="images images3">
+              <img
+                src="./img/fv/kitchen1.jpg"
+                alt="3枚目の写真1"
+                class="photo1 img05"
+              />
+              <div class="slide3-right">
+                <img
+                  src="./img/fv/plant.jpg"
+                  alt="3枚目の写真2"
+                  class="photo2 img06"
+                />
+                <img
+                  src="./img/fv/kitchen2.jpg"
+                  alt="3枚目の写真3"
+                  class="photo3 img07"
+                />
+                <div class="text slide3-right-text">居心地のいい家</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4枚目セット -->
+          <div class="slide slide4">
+            <div class="images images4">
+              <div class="text slide4-left-text">
+                イコール<br />住み心地のいい家
+              </div>
+              <img
+                src="./img/fv/slope.jpg"
+                alt="4枚目の写真1"
+                class="photo1 img08"
+              />
+              <img
+                src="./img/fv/door2.jpg"
+                alt="4枚目の写真2"
+                class="photo2 img09"
+              />
+            </div>
+          </div>
+
+          <!-- 5枚目セット -->
+          <div class="slide slide5">
+            <div class="images images5">
+              <div class="slide5-left">
+                <img
+                  src="./img/fv/garden1.jpg"
+                  alt="5枚目の写真1"
+                  class="photo1 img10"
+                />
+                <div class="text slide5-left-text">
+                  素敵な家<br />一緒に建ててみませんか
+                </div>
+              </div>
+              <img
+                src="./img/fv/garden2.jpg"
+                alt="5枚目の写真2"
+                class="photo2 img11"
+              />
+            </div>
+          </div>
+        </div>
+
+        <section id="news" class="section news">
+          <div class="section__inner">
+            <h2 class="section__head">
+              <span class="section__head-main">NEWS</span>
+            </h2>
+            <div class="section__contents">
+              <div class="news__contents-left">
+                <div class="news__card">
+                  <div class="news__lists">
+                    <a href="" class="news__list news-link">
+                      <div class="news-link__meta">
+                        <time class="news-link__date" datetime="2025-02-15"
+                          >2025年2月15日</time
+                        >
+                      </div>
+                      <h3 class="news-link__title">横浜市戸塚区上棟</h3>
+                    </a>
+                    <a href="" class="news__list news-link">
+                      <div class="news-link__meta">
+                        <time class="news-link__date" datetime="2024-12-25"
+                          >2024年12月25日</time
+                        >
+                      </div>
+                      <h3 class="news-link__title">
+                        横浜市戸塚区の地盤改良工事開始
+                      </h3>
+                    </a>
+                    <a href="" class="news__list news-link">
+                      <div class="news-link__meta">
+                        <time class="news-link__date" datetime="2022-12-21"
+                          >2024年12月21日</time
+                        >
+                      </div>
+                      <h3 class="news-link__title">
+                        横浜市戸塚区のお客様の新築工事がスタート！
+                      </h3>
+                    </a>
+                  </div>
+                  <div class="news__link"><a href="">もっとみる</a></div>
+                </div>
+                <div class="news__img-left"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="future" class="section future">
+          <div class="section__inner">
+            <h2 class="section__head--line-none">
+              <span class="section__head-main">ONELIEBELLの目指すもの</span>
+            </h2>
+            <div class="section__contents-future">
+              <div class="section__contents--future">
+                <div class="future-img-1">
+                  <img src="./img/img-1.png" alt="" />
+                </div>
+                <div class="section__contents-future-text--1">
+                  <p class="section__lead-text future-text-1">
+                    近年、気候変動による気温の上昇や<br
+                      class="pc"
+                    />それに伴う大雪など、夏の暑さや冬の寒さは厳しさを増し<br
+                      class="pc"
+                    />私たちの暮らしへの影響はますます大きくなっています。
+                  </p>
+                  <p class="section__lead-text future-text-2">
+                    その要因の一つとして、私たちの日常生活で排出される<br
+                      class="pc"
+                    />二酸化炭素もこの気候変動に大きな影響を与えています。
+                  </p>
+                </div>
+              </div>
+              <div class="section__contents-future-2">
+                <div class="section__contents-future-text">
+                  <p class="section__lead-text future-text-3">
+                    私たちは家づくりの専門家として、日々の生活を快適に過ごすため<br
+                      class="pc"
+                    />「高気密高断熱「自然エネルギーをうまく利用した設計」をお勧めしています。
+                  </p>
+                  <p class="section__lead-text future-text-4">
+                    夏涼しく冬暖かい「住み心地のいい家」を建てる事で<br
+                      class="pc"
+                    />冷暖房の使用を最小限にし、電気の使用量を抑える事が出来ます。
+                  </p>
+                  <p class="section__lead-text future-text-5">
+                    つまり<br />電気代が安くなる。
+                  </p>
+                  <p class="section__lead-text future-text-6">
+                    CO2排出量が抑えられ<br
+                      class="pc"
+                    />地球温暖化の進行を遅らせる事が出来る。
+                  </p>
+                </div>
+                <div class="future-img-2">
+                  <img src="./img/img-2.jpg" alt="" />
+                </div>
+              </div>
+              <div class="section__contents-future-3">
+                <div class="future-img-3">
+                  <img src="./img/img-3.jpg" alt="" />
+                </div>
+                <div class="section__future-text">
+                  <p class="section__lead-text-3 future-text-7">
+                    人に優しく 地球に優しく
+                  </p>
+                  <p class="section__lead-text-3 future-text-8">
+                    私たちは<br />建てるだけで終わらない<br />住み続けるお客様に喜ばれる家<br />社会に貢献できる家を建てていくことを目指しています。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="works" class="section works">
+          <div class="section__inner-works">
+            <h2 class="section__head--line-none">
+              <span class="section__head-main">WORKS</span>
+            </h2>
+            <div class="works__cards">
+              <div class="works__card">
+                <div class="works__card-img">
+                  <img src="./img/works-1.png" alt="" />
+                </div>
+                <div class="works__card-text">
+                  <p class="works__item-name">逗子市</p>
+                  <p class="works__item-text">2025.2<br />バルコニー改修工事</p>
+                  <p class="works__item-link">
+                    <a href="#">詳しく見る</a>
+                  </p>
+                </div>
+              </div>
+              <div class="works__card">
+                <div class="works__card-img">
+                  <img src="./img/works-2.png" alt="" />
+                </div>
+                <div class="works__card-text">
+                  <p class="works__item-name">茅ヶ崎市</p>
+                  <p class="works__item-text">
+                    2024.10<br />外壁の一角にデッキスペースを造作
+                  </p>
+                  <p class="works__item-link">
+                    <a href="#">詳しく見る</a>
+                  </p>
+                </div>
+              </div>
+              <div class="works__card">
+                <div class="works__card-img">
+                  <img src="./img/works-3.png" alt="" />
+                </div>
+                <div class="works__card-text">
+                  <p class="works__item-name">茅ヶ崎市</p>
+                  <p class="works__item-text">
+                    2024.10<br />倉庫内に事務スペースを造作。
+                  </p>
+                  <p class="works__item-link">
+                    <a href="#">詳しく見る</a>
+                  </p>
+                </div>
+              </div>
+              <div class="works__card">
+                <div class="works__card-img">
+                  <img src="./img/works-4.png" alt="" />
+                </div>
+                <div class="works__card-text">
+                  <p class="works__item-name">茅ヶ崎市</p>
+                  <p class="works__item-text">
+                    2024.10<br />ガレージ兼倉庫の外壁を板張りに。
+                  </p>
+                  <p class="works__item-link">
+                    <a href="#">詳しく見る</a>
+                  </p>
+                </div>
+              </div>
+              <div class="works__card">
+                <div class="works__card-img">
+                  <img src="./img/works-6.png" alt="" />
+                </div>
+                <div class="works__card-text">
+                  <p class="works__item-name">横須賀市</p>
+                  <p class="works__item-text">
+                    2024.12<br />寝室　畳→フローリング
+                  </p>
+                  <p class="works__item-link">
+                    <a href="#">詳しく見る</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <small class="footer__copy"
+            >&copy; ワンリーベル株式会社 All rights reserved.</small
+          >
+        </footer>
+      </main>
+    </div>
+    <!-- jquery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./js/index.js"></script>
+
+    <script
+      type="text/javascript"
+      src="http://code.jquery.com/jquery-1.11.0.min.js"
+    ></script>
+    <script
+      type="text/javascript"
+      src="http://code.jquery.com/jquery-migrate-1.2.1.min.js"
+    ></script>
+    <script type="text/javascript" src="slick/slick.min.js"></script>
+
+    <script>
+      $(".works__cards").slick({
+        centerMode: true,
+        centerPadding: "60px",
+        slidesToShow: 4,
+        responsive: [
+          {
+            breakpoint: 1000,
+            settings: {
+              arrows: false,
+              centerMode: true,
+              centerPadding: "40px",
+              slidesToShow: 3,
+            },
+          },
+          {
+            breakpoint: 480,
+            settings: {
+              arrows: false,
+              centerMode: true,
+              centerPadding: "40px",
+              slidesToShow: 1,
+            },
+          },
+        ],
+      });
+    </script>
+  </body>
+</html>
